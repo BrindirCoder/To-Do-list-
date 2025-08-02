@@ -1,0 +1,8 @@
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.exe.config
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.exe
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\bin\Debug\ToDoListApp.pdb
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.csproj.AssemblyReference.cache
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.csproj.CoreCompileInputs.cache
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.exe
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.pdb
+C:\Users\alone\Desktop\ToDoListApp\ToDoListApp\obj\Debug\ToDoListApp.exe.config
